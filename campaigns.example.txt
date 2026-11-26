@@ -1,0 +1,9 @@
+# one tag per line: <platform>_<placement>[_<id>]
+ig_reel_12        # Instagram Reel #12, ManyChat "BOOK" comment -> DM button
+ig_reel_07
+ig_bio
+tt_video_31       # TikTok, pinned comment
+tt_bio
+yt_desc           # YouTube long video description
+yt_shorts_04
+tg_channel_post   # button under a channel post

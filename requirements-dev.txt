@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+pytest-asyncio>=0.24
+pillow>=10  # only for tools/make_assets.py and tools/make_demo_gif.py
